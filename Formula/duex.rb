@@ -86,8 +86,6 @@ class Duex < Formula
     end
   end
 
-  deprecate! date: "2026-08-22", because: "it has moved to the evilmarty/tap repository"
-
   head do
     url "https://github.com/evilmarty/duex.git", branch: "main"
     depends_on "go" => :build
